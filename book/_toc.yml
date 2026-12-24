@@ -9,6 +9,8 @@ parts:
       url: https://geo-smart.github.io/index.html
     - title: Project Pythia Foundations
       url: https://foundations.projectpythia.org/landing-page.html
+    - title: GitHub Repository
+      url: https://github.com/geo-smart/AI-for-physics-inspired-hydrology-modeling
     - title: About Use Case Library
       file: chapters/about
 
