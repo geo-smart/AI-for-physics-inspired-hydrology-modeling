@@ -1,7 +1,7 @@
 # Book settings
 # Learn more at https://jupyterbook.org/customize/config.html
 
-title: "Use Case Template"
+title: "AI for Physics-inspired Hydrology Modeling"
 author: eScience Institute, University of Washington
 logo: img/GeoSMART_logo.svg
 only_build_toc_files: true
@@ -33,7 +33,7 @@ parse:
 # See https://jupyterbook.org/content/execute.html
 execute:
   # NOTE: 'cache' to use jupyter-cache, or 'force' to run all
-  execute_notebooks: 'cache'
+  execute_notebooks: 'off'
   exclude_patterns: ["*rendered*", "*skip*"]
   allow_errors: false
   # Per-cell notebook execution limit (seconds)

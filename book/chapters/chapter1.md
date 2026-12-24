@@ -1,4 +1,4 @@
-# Chapter 7: AI for physics-inspired hydrology modeling
+# AI for physics-inspired hydrology modeling
 
 ## Introduction
 
@@ -32,5 +32,5 @@ Note: Please refer to the original source for software versions and the complete
 
 ## Code
 
-- [ai_for_physics_inspired_hydrology_modeling.ipynb](ai_for_physics_inspired_hydrology_modeling.ipynb)
-- [prerequisite packages](environment.yml)
+- [ai_for_physics_inspired_hydrology_modeling.ipynb](chapter2.ipynb)
+- [prerequisite packages](https://github.com/geo-smart/AI-for-physics-inspired-hydrology-modeling/blob/main/conda/environment.yml)

@@ -63,3 +63,30 @@
 ```{glossary}
 < TODO: Fill Out >
 ```
+## Hydrology and ML Concepts
+
+```{glossary}
+Automatic differentiation
+  Numerical technique that computes exact derivatives of a program by applying the chain rule over its computation graph; the basis of backpropagation.
+
+CAMELS
+  Catchment Attributes and Meteorology for Large-sample Studies, a dataset of minimally-impacted basins with forcing, attributes and streamflow.
+
+Hybrid model
+  A model combining a data-driven component with a traditional ODE/PDE-based component.
+
+KGML
+  Knowledge Guided Machine Learning, an informal umbrella for ML approaches that incorporate domain knowledge.
+
+Neural ODE
+  Neural network whose hidden state is defined by an ordinary differential equation.
+
+NSE
+  Nash-Sutcliffe efficiency; 1 is a perfect fit, values above 0 beat the observed mean.
+
+PINN
+  Physics-Inspired (or -Informed) Neural Network whose loss encourages satisfying a given equation.
+
+Reservoir model
+  Conceptual storage model where outflow depends on stored volume; linear if proportional, otherwise nonlinear.
+```

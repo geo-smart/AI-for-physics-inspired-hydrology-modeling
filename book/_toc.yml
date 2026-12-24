@@ -12,11 +12,11 @@ parts:
     - title: About Use Case Library
       file: chapters/about
 
-- caption: Chapter One
+- caption: Chapter 1 – Introduction and Motivation
   chapters:
     - file: chapters/chapter1
 
-- caption: Chapter Two
+- caption: Chapter 2 – Tutorial Notebook
   chapters:
     - file: chapters/chapter2
 
